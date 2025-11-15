@@ -1,0 +1,92 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Import comprehensive RTL styles */
+@import './styles/rtl.css';
+
+/* Custom Color Scheme */
+:root {
+  --color-dark-green: #135052;
+  --color-light-green: #ACC7C1;
+  --color-white: #FFFFFF;
+  --color-dark-red: #9B2F38;
+}
+
+/* Apply color scheme to body */
+body {
+  --tw-bg-opacity: 1;
+  background-color: var(--color-white);
+  color: var(--color-dark-green);
+}
+
+/* Global loader */
+.loader {
+  /* Match site gradient (dark green → light green) */
+  --c:no-repeat linear-gradient(90deg, #135052 0%, #ACC7C1 100%);
+  background:
+    var(--c),var(--c),var(--c),
+    var(--c),var(--c),var(--c),
+    var(--c),var(--c),var(--c);
+  background-size: 16px 16px;
+  animation:
+    l32-1 1s infinite,
+    l32-2 1s infinite;
+  width:45px;height:45px;
+  border-radius: 10px;
+}
+
+@keyframes l32-1 {
+  0%,100% {width:45px;height:45px}
+  35%,65% {width:65px;height:65px}
+}
+@keyframes l32-2 {
+  0%,40%  {background-position: 0 0,0 50%, 0 100%,50% 100%,100% 100%,100% 50%,100% 0,50% 0,  50% 50% }
+  60%,100%{background-position: 0 50%, 0 100%,50% 100%,100% 100%,100% 50%,100% 0,50% 0,0 0,  50% 50% }
+}
+
+/* NProgress (global top loader) theming */
+#nprogress {
+  pointer-events: none;
+}
+#nprogress .bar {
+  background: linear-gradient(90deg, #135052 0%, #ACC7C1 100%);
+  position: fixed;
+  z-index: 9999;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 3px;
+}
+#nprogress .peg {
+  box-shadow: 0 0 10px #ACC7C1, 0 0 5px #135052;
+}
+#nprogress .spinner {
+  display: none !important;
+}
+
+/* Marquee Animation */
+.marquee-container {
+  width: 100%;
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.marquee-content {
+  display: inline-block;
+  animation: marquee 30s linear infinite;
+  white-space: nowrap;
+}
+
+.marquee-content:hover {
+  animation-play-state: paused;
+}
+
+@keyframes marquee {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}

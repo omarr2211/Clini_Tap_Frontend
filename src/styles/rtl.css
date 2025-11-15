@@ -1,0 +1,712 @@
+/* Comprehensive RTL Support for Arabic */
+
+/* Base RTL styles */
+[dir="rtl"] {
+  text-align: right;
+  direction: rtl;
+}
+
+/* RTL Text alignment overrides */
+[dir="rtl"] .text-left {
+  text-align: right !important;
+}
+
+[dir="rtl"] .text-right {
+  text-align: left !important;
+}
+
+[dir="rtl"] .text-center {
+  text-align: center !important;
+}
+
+/* RTL Spacing utilities - Enhanced */
+[dir="rtl"] .space-x-1 > * + * {
+  margin-left: 0 !important;
+  margin-right: 0.25rem !important;
+}
+
+[dir="rtl"] .space-x-2 > * + * {
+  margin-left: 0 !important;
+  margin-right: 0.5rem !important;
+}
+
+[dir="rtl"] .space-x-3 > * + * {
+  margin-left: 0 !important;
+  margin-right: 0.75rem !important;
+}
+
+[dir="rtl"] .space-x-4 > * + * {
+  margin-left: 0 !important;
+  margin-right: 1rem !important;
+}
+
+[dir="rtl"] .space-x-6 > * + * {
+  margin-left: 0 !important;
+  margin-right: 1.5rem !important;
+}
+
+[dir="rtl"] .space-x-8 > * + * {
+  margin-left: 0 !important;
+  margin-right: 2rem !important;
+}
+
+[dir="rtl"] .space-x-12 > * + * {
+  margin-left: 0 !important;
+  margin-right: 3rem !important;
+}
+
+/* RTL Margin utilities - Enhanced */
+[dir="rtl"] .ml-1 {
+  margin-left: 0 !important;
+  margin-right: 0.25rem !important;
+}
+
+[dir="rtl"] .ml-2 {
+  margin-left: 0 !important;
+  margin-right: 0.5rem !important;
+}
+
+[dir="rtl"] .ml-3 {
+  margin-left: 0 !important;
+  margin-right: 0.75rem !important;
+}
+
+[dir="rtl"] .ml-4 {
+  margin-left: 0 !important;
+  margin-right: 1rem !important;
+}
+
+[dir="rtl"] .ml-6 {
+  margin-left: 0 !important;
+  margin-right: 1.5rem !important;
+}
+
+[dir="rtl"] .ml-8 {
+  margin-left: 0 !important;
+  margin-right: 2rem !important;
+}
+
+[dir="rtl"] .ml-12 {
+  margin-left: 0 !important;
+  margin-right: 3rem !important;
+}
+
+[dir="rtl"] .mr-1 {
+  margin-right: 0 !important;
+  margin-left: 0.25rem !important;
+}
+
+[dir="rtl"] .mr-2 {
+  margin-right: 0 !important;
+  margin-left: 0.5rem !important;
+}
+
+[dir="rtl"] .mr-3 {
+  margin-right: 0 !important;
+  margin-left: 0.75rem !important;
+}
+
+[dir="rtl"] .mr-4 {
+  margin-right: 0 !important;
+  margin-left: 1rem !important;
+}
+
+[dir="rtl"] .mr-6 {
+  margin-right: 0 !important;
+  margin-left: 1.5rem !important;
+}
+
+[dir="rtl"] .mr-8 {
+  margin-right: 0 !important;
+  margin-left: 2rem !important;
+}
+
+[dir="rtl"] .mr-12 {
+  margin-right: 0 !important;
+  margin-left: 3rem !important;
+}
+
+/* RTL Padding utilities - Enhanced */
+[dir="rtl"] .pl-1 {
+  padding-left: 0 !important;
+  padding-right: 0.25rem !important;
+}
+
+[dir="rtl"] .pl-2 {
+  padding-left: 0 !important;
+  padding-right: 0.5rem !important;
+}
+
+[dir="rtl"] .pl-3 {
+  padding-left: 0 !important;
+  padding-right: 0.75rem !important;
+}
+
+[dir="rtl"] .pl-4 {
+  padding-left: 0 !important;
+  padding-right: 1rem !important;
+}
+
+[dir="rtl"] .pl-6 {
+  padding-left: 0 !important;
+  padding-right: 1.5rem !important;
+}
+
+[dir="rtl"] .pl-8 {
+  padding-left: 0 !important;
+  padding-right: 2rem !important;
+}
+
+[dir="rtl"] .pl-9 {
+  padding-left: 0 !important;
+  padding-right: 2.25rem !important;
+}
+
+[dir="rtl"] .pl-12 {
+  padding-left: 0 !important;
+  padding-right: 3rem !important;
+}
+
+[dir="rtl"] .pr-1 {
+  padding-right: 0 !important;
+  padding-left: 0.25rem !important;
+}
+
+[dir="rtl"] .pr-2 {
+  padding-right: 0 !important;
+  padding-left: 0.5rem !important;
+}
+
+[dir="rtl"] .pr-3 {
+  padding-right: 0 !important;
+  padding-left: 0.75rem !important;
+}
+
+[dir="rtl"] .pr-4 {
+  padding-right: 0 !important;
+  padding-left: 1rem !important;
+}
+
+[dir="rtl"] .pr-6 {
+  padding-right: 0 !important;
+  padding-left: 1.5rem !important;
+}
+
+[dir="rtl"] .pr-8 {
+  padding-right: 0 !important;
+  padding-left: 2rem !important;
+}
+
+[dir="rtl"] .pr-9 {
+  padding-right: 0 !important;
+  padding-left: 2.25rem !important;
+}
+
+[dir="rtl"] .pr-12 {
+  padding-right: 0 !important;
+  padding-left: 3rem !important;
+}
+
+/* RTL Flex utilities */
+[dir="rtl"] .flex-row {
+  flex-direction: row-reverse !important;
+}
+
+[dir="rtl"] .flex-row-reverse {
+  flex-direction: row !important;
+}
+
+[dir="rtl"] .flex-col {
+  flex-direction: column !important;
+}
+
+[dir="rtl"] .flex-col-reverse {
+  flex-direction: column-reverse !important;
+}
+
+/* RTL Grid utilities */
+[dir="rtl"] .grid-cols-2 > *:nth-child(1) {
+  order: 2 !important;
+}
+
+[dir="rtl"] .grid-cols-2 > *:nth-child(2) {
+  order: 1 !important;
+}
+
+[dir="rtl"] .grid-cols-3 > *:nth-child(1) {
+  order: 3 !important;
+}
+
+[dir="rtl"] .grid-cols-3 > *:nth-child(2) {
+  order: 2 !important;
+}
+
+[dir="rtl"] .grid-cols-3 > *:nth-child(3) {
+  order: 1 !important;
+}
+
+/* RTL Border radius utilities */
+[dir="rtl"] .rounded-l-lg {
+  border-top-left-radius: 0 !important;
+  border-bottom-left-radius: 0 !important;
+  border-top-right-radius: 0.5rem !important;
+  border-bottom-right-radius: 0.5rem !important;
+}
+
+[dir="rtl"] .rounded-r-lg {
+  border-top-right-radius: 0 !important;
+  border-bottom-right-radius: 0 !important;
+  border-top-left-radius: 0.5rem !important;
+  border-bottom-left-radius: 0.5rem !important;
+}
+
+[dir="rtl"] .rounded-l-xl {
+  border-top-left-radius: 0 !important;
+  border-bottom-left-radius: 0 !important;
+  border-top-right-radius: 0.75rem !important;
+  border-bottom-right-radius: 0.75rem !important;
+}
+
+[dir="rtl"] .rounded-r-xl {
+  border-top-right-radius: 0 !important;
+  border-bottom-right-radius: 0 !important;
+  border-top-left-radius: 0.75rem !important;
+  border-bottom-left-radius: 0.75rem !important;
+}
+
+[dir="rtl"] .rounded-l-2xl {
+  border-top-left-radius: 0 !important;
+  border-bottom-left-radius: 0 !important;
+  border-top-right-radius: 1rem !important;
+  border-bottom-right-radius: 1rem !important;
+}
+
+[dir="rtl"] .rounded-r-2xl {
+  border-top-right-radius: 0 !important;
+  border-bottom-right-radius: 0 !important;
+  border-top-left-radius: 1rem !important;
+  border-bottom-left-radius: 1rem !important;
+}
+
+/* RTL Border utilities */
+[dir="rtl"] .border-l {
+  border-left: none !important;
+  border-right: 1px solid !important;
+}
+
+[dir="rtl"] .border-r {
+  border-right: none !important;
+  border-left: 1px solid !important;
+}
+
+[dir="rtl"] .border-l-2 {
+  border-left: none !important;
+  border-right: 2px solid !important;
+}
+
+[dir="rtl"] .border-r-2 {
+  border-right: none !important;
+  border-left: 2px solid !important;
+}
+
+/* RTL Position utilities */
+[dir="rtl"] .left-0 {
+  left: auto !important;
+  right: 0 !important;
+}
+
+[dir="rtl"] .right-0 {
+  right: auto !important;
+  left: 0 !important;
+}
+
+[dir="rtl"] .left-2 {
+  left: auto !important;
+  right: 0.5rem !important;
+}
+
+[dir="rtl"] .right-2 {
+  right: auto !important;
+  left: 0.5rem !important;
+}
+
+[dir="rtl"] .left-3 {
+  left: auto !important;
+  right: 0.75rem !important;
+}
+
+[dir="rtl"] .right-3 {
+  right: auto !important;
+  left: 0.75rem !important;
+}
+
+[dir="rtl"] .left-4 {
+  left: auto !important;
+  right: 1rem !important;
+}
+
+[dir="rtl"] .right-4 {
+  right: auto !important;
+  left: 1rem !important;
+}
+
+/* RTL Transform utilities */
+[dir="rtl"] .-translate-x-full {
+  transform: translateX(100%) !important;
+}
+
+[dir="rtl"] .translate-x-0 {
+  transform: translateX(0) !important;
+}
+
+[dir="rtl"] .translate-x-full {
+  transform: translateX(-100%) !important;
+}
+
+/* RTL Component-specific utilities */
+[dir="rtl"] .sidebar-left {
+  left: auto !important;
+  right: 0 !important;
+}
+
+[dir="rtl"] .sidebar-right {
+  right: auto !important;
+  left: 0 !important;
+}
+
+/* RTL Input and form utilities */
+[dir="rtl"] input[type="text"],
+[dir="rtl"] input[type="email"],
+[dir="rtl"] input[type="password"],
+[dir="rtl"] input[type="number"],
+[dir="rtl"] input[type="tel"],
+[dir="rtl"] textarea,
+[dir="rtl"] select {
+  text-align: right !important;
+}
+
+/* RTL Button utilities */
+[dir="rtl"] .btn-icon-left {
+  flex-direction: row-reverse !important;
+}
+
+[dir="rtl"] .btn-icon-right {
+  flex-direction: row !important;
+}
+
+/* RTL Navigation utilities */
+[dir="rtl"] .nav-item-left {
+  margin-left: 0 !important;
+  margin-right: 1rem !important;
+}
+
+[dir="rtl"] .nav-item-right {
+  margin-right: 0 !important;
+  margin-left: 1rem !important;
+}
+
+/* RTL Card utilities */
+[dir="rtl"] .card-header-left {
+  padding-left: 0 !important;
+  padding-right: 1.5rem !important;
+}
+
+[dir="rtl"] .card-header-right {
+  padding-right: 0 !important;
+  padding-left: 1.5rem !important;
+}
+
+/* RTL Modal utilities */
+[dir="rtl"] .modal-close-left {
+  left: auto !important;
+  right: 1rem !important;
+}
+
+[dir="rtl"] .modal-close-right {
+  right: auto !important;
+  left: 1rem !important;
+}
+
+/* RTL Table utilities */
+[dir="rtl"] .table-header-left {
+  text-align: right !important;
+}
+
+[dir="rtl"] .table-header-right {
+  text-align: left !important;
+}
+
+/* RTL List utilities */
+[dir="rtl"] .list-item-left {
+  padding-left: 0 !important;
+  padding-right: 1rem !important;
+}
+
+[dir="rtl"] .list-item-right {
+  padding-right: 0 !important;
+  padding-left: 1rem !important;
+}
+
+/* RTL Icon positioning utilities */
+[dir="rtl"] .icon-left {
+  margin-left: 0 !important;
+  margin-right: 0.5rem !important;
+}
+
+[dir="rtl"] .icon-right {
+  margin-right: 0 !important;
+  margin-left: 0.5rem !important;
+}
+
+/* RTL Gradient utilities */
+[dir="rtl"] .gradient-l-r {
+  background: linear-gradient(to left, var(--tw-gradient-stops)) !important;
+}
+
+[dir="rtl"] .gradient-r-l {
+  background: linear-gradient(to right, var(--tw-gradient-stops)) !important;
+}
+
+/* RTL Shadow utilities */
+[dir="rtl"] .shadow-left {
+  box-shadow: -4px 0 6px -1px rgba(0, 0, 0, 0.1) !important;
+}
+
+[dir="rtl"] .shadow-right {
+  box-shadow: 4px 0 6px -1px rgba(0, 0, 0, 0.1) !important;
+}
+
+/* RTL Specific component adjustments */
+[dir="rtl"] .search-icon-left {
+  left: auto !important;
+  right: 0.75rem !important;
+}
+
+[dir="rtl"] .search-icon-right {
+  right: auto !important;
+  left: 0.75rem !important;
+}
+
+[dir="rtl"] .clear-button-left {
+  left: auto !important;
+  right: 0.5rem !important;
+}
+
+[dir="rtl"] .clear-button-right {
+  right: auto !important;
+  left: 0.5rem !important;
+}
+
+/* RTL Form layout adjustments */
+[dir="rtl"] .form-group-left {
+  padding-left: 0 !important;
+  padding-right: 1rem !important;
+}
+
+[dir="rtl"] .form-group-right {
+  padding-right: 0 !important;
+  padding-left: 1rem !important;
+}
+
+/* RTL Button group adjustments */
+[dir="rtl"] .btn-group-left {
+  border-top-left-radius: 0 !important;
+  border-bottom-left-radius: 0 !important;
+  border-top-right-radius: 0.375rem !important;
+  border-bottom-right-radius: 0.375rem !important;
+}
+
+[dir="rtl"] .btn-group-right {
+  border-top-right-radius: 0 !important;
+  border-bottom-right-radius: 0 !important;
+  border-top-left-radius: 0.375rem !important;
+  border-bottom-left-radius: 0.375rem !important;
+}
+
+/* RTL Dropdown adjustments */
+[dir="rtl"] .dropdown-left {
+  left: auto !important;
+  right: 0 !important;
+}
+
+[dir="rtl"] .dropdown-right {
+  right: auto !important;
+  left: 0 !important;
+}
+
+/* RTL Tooltip adjustments */
+[dir="rtl"] .tooltip-left {
+  left: auto !important;
+  right: 100% !important;
+}
+
+[dir="rtl"] .tooltip-right {
+  right: auto !important;
+  left: 100% !important;
+}
+
+/* RTL Progress bar adjustments */
+[dir="rtl"] .progress-left {
+  left: auto !important;
+  right: 0 !important;
+}
+
+[dir="rtl"] .progress-right {
+  right: auto !important;
+  left: 0 !important;
+}
+
+/* RTL Timeline adjustments */
+[dir="rtl"] .timeline-left {
+  left: auto !important;
+  right: 0 !important;
+}
+
+[dir="rtl"] .timeline-right {
+  right: auto !important;
+  left: 0 !important;
+}
+
+/* RTL Carousel adjustments */
+[dir="rtl"] .carousel-prev {
+  left: auto !important;
+  right: 1rem !important;
+}
+
+[dir="rtl"] .carousel-next {
+  right: auto !important;
+  left: 1rem !important;
+}
+
+/* RTL Notification adjustments */
+[dir="rtl"] .notification-left {
+  left: auto !important;
+  right: 1rem !important;
+}
+
+[dir="rtl"] .notification-right {
+  right: auto !important;
+  left: 1rem !important;
+}
+
+/* RTL Menu adjustments */
+[dir="rtl"] .menu-left {
+  left: auto !important;
+  right: 0 !important;
+}
+
+[dir="rtl"] .menu-right {
+  right: auto !important;
+  left: 0 !important;
+}
+
+/* RTL Tab adjustments */
+[dir="rtl"] .tab-left {
+  border-left: none !important;
+  border-right: 2px solid !important;
+}
+
+[dir="rtl"] .tab-right {
+  border-right: none !important;
+  border-left: 2px solid !important;
+}
+
+/* RTL Accordion adjustments */
+[dir="rtl"] .accordion-left {
+  padding-left: 0 !important;
+  padding-right: 1rem !important;
+}
+
+[dir="rtl"] .accordion-right {
+  padding-right: 0 !important;
+  padding-left: 1rem !important;
+}
+
+/* RTL Breadcrumb adjustments */
+[dir="rtl"] .breadcrumb-left {
+  margin-left: 0 !important;
+  margin-right: 0.5rem !important;
+}
+
+[dir="rtl"] .breadcrumb-right {
+  margin-right: 0 !important;
+  margin-left: 0.5rem !important;
+}
+
+/* RTL Pagination adjustments */
+[dir="rtl"] .pagination-left {
+  margin-left: 0 !important;
+  margin-right: 0.5rem !important;
+}
+
+[dir="rtl"] .pagination-right {
+  margin-right: 0 !important;
+  margin-left: 0.5rem !important;
+}
+
+/* RTL Alert adjustments */
+[dir="rtl"] .alert-left {
+  padding-left: 0 !important;
+  padding-right: 1rem !important;
+}
+
+[dir="rtl"] .alert-right {
+  padding-right: 0 !important;
+  padding-left: 1rem !important;
+}
+
+/* RTL Badge adjustments */
+[dir="rtl"] .badge-left {
+  margin-left: 0 !important;
+  margin-right: 0.5rem !important;
+}
+
+[dir="rtl"] .badge-right {
+  margin-right: 0 !important;
+  margin-left: 0.5rem !important;
+}
+
+/* RTL Avatar adjustments */
+[dir="rtl"] .avatar-left {
+  margin-left: 0 !important;
+  margin-right: 0.5rem !important;
+}
+
+[dir="rtl"] .avatar-right {
+  margin-right: 0 !important;
+  margin-left: 0.5rem !important;
+}
+
+/* RTL Divider adjustments */
+[dir="rtl"] .divider-left {
+  margin-left: 0 !important;
+  margin-right: 1rem !important;
+}
+
+[dir="rtl"] .divider-right {
+  margin-right: 0 !important;
+  margin-left: 1rem !important;
+}
+
+/* RTL Spinner adjustments */
+[dir="rtl"] .spinner-left {
+  margin-left: 0 !important;
+  margin-right: 0.5rem !important;
+}
+
+[dir="rtl"] .spinner-right {
+  margin-right: 0 !important;
+  margin-left: 0.5rem !important;
+}
+
+/* RTL Skeleton adjustments */
+[dir="rtl"] .skeleton-left {
+  margin-left: 0 !important;
+  margin-right: 0.5rem !important;
+}
+
+[dir="rtl"] .skeleton-right {
+  margin-right: 0 !important;
+  margin-left: 0.5rem !important;
+}
+
